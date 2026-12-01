@@ -1,0 +1,10 @@
+{
+  "name": "subagent-conductor",
+  "version": "1.0.1",
+  "description": "Decide when to delegate to subagents and when not to, write self-contained briefs, route models and tool scopes, and verify what comes back. One skill plus five scoped subagents.",
+  "author": { "name": "lineuxyz", "url": "https://github.com/lineuxyz" },
+  "homepage": "https://github.com/lineuxyz/subagent-conductor",
+  "repository": "https://github.com/lineuxyz/subagent-conductor",
+  "license": "MIT",
+  "keywords": ["subagents", "delegation", "orchestration", "parallel-agents", "code-review", "verification", "claude-code", "codex", "agent-skills"]
+}

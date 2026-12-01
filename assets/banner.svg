@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">subagent-conductor</title>
+  <desc id="desc">One node fanning out to four nodes, with one path returning to the first. Text: subagent-conductor. Delegate when it pays, brief like a peer, check what comes back.</desc>
+  <rect width="1280" height="320" fill="#1c1b19"/>
+  <g stroke="#e9a23b" stroke-width="3" fill="none" stroke-linecap="round">
+    <line x1="1000" y1="160" x2="1150" y2="82"/>
+    <line x1="1000" y1="160" x2="1150" y2="134"/>
+    <line x1="1000" y1="160" x2="1150" y2="186"/>
+    <line x1="1000" y1="160" x2="1150" y2="238"/>
+    <path d="M1150 238 C 1110 290, 1030 270, 1006 176" stroke-dasharray="6 8"/>
+  </g>
+  <circle cx="1000" cy="160" r="16" fill="#e9a23b"/>
+  <g fill="#1c1b19" stroke="#f1ece2" stroke-width="3">
+    <circle cx="1150" cy="82" r="10"/>
+    <circle cx="1150" cy="134" r="10"/>
+    <circle cx="1150" cy="186" r="10"/>
+    <circle cx="1150" cy="238" r="10"/>
+  </g>
+  <text x="96" y="168" fill="#f1ece2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1">subagent-conductor</text>
+  <text x="98" y="222" fill="#b9b2a5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28">Delegate when it pays. Brief like a peer. Check what comes back.</text>
+</svg>

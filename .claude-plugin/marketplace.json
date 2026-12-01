@@ -1,0 +1,16 @@
+{
+  "name": "subagent-conductor",
+  "owner": {
+    "name": "lineuxyz",
+    "url": "https://github.com/lineuxyz"
+  },
+  "description": "Delegation discipline for coding agents: when to spawn subagents, how to brief them, how to verify their work.",
+  "plugins": [
+    {
+      "name": "subagent-conductor",
+      "source": "./",
+      "description": "Decide when to delegate to subagents and when not to, write self-contained briefs, route models and tool scopes, and verify what comes back.",
+      "version": "1.0.1"
+    }
+  ]
+}
